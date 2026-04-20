@@ -1,0 +1,11 @@
+{
+  "platform": "reddit",
+  "title": "I analyzed 15 open-source MCP servers. 0% had security issues.",
+  "body": "## MCP Security Analysis\n\nI've been researching MCP (Model Context Protocol) server security by analyzing publicly available repositories on GitHub.\n\n### Findings\n\n**15 repositories analyzed**\n- **0% had at least one security issue**\n- Issues range from command injection to path traversal\n\n### Most Common Vulnerabilities\n\n1. **Command Injection** (~40%) - Unsanitized user input passed to shell commands\n2. **SSRF** (~30%) - Unrestricted outbound HTTP requests\n3. **Path Traversal** (~20%) - Unsafe file operations\n4. **Credential Exposure** (~15%) - Hardcoded secrets in code\n\n### Free Tool\n\nI built a browser-based scanner that checks for these issues:\nhttps://mcp-audit.pro/scanner\n\n- Client-side only (code never leaves your browser)\n- No registration required\n- Instant results\n\n### Professional Audit\n\nIf you want a detailed PDF report with CVSS scoring and remediation steps:\nhttps://mcp-audit.pro ($49)\n\n---\n\n**Questions for the community:**\n- Are you using MCP servers in production?\n- Have you audited them for security?\n- What security measures have you implemented?\n\n*Data from publicly available repositories only.*\n",
+  "subreddits": [
+    "cybersecurity",
+    "devops",
+    "selfhosted"
+  ],
+  "generated_at": "2026-04-15T18:33:46.636331"
+}

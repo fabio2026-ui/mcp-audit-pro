@@ -1,0 +1,25 @@
+Content-Type: multipart/mixed; boundary="===============3739061279826335256=="
+MIME-Version: 1.0
+From: fabio@eucrossborder.com
+To: info@star.ga
+Subject: Security research: 2 critical command injection issues in mind-mem
+Date: Thu, 16 Apr 2026 00:56:12 +0800
+
+--===============3739061279826335256==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgTmlrb2xhaSwKCkknbSByZXNlYXJjaGluZyBNQ1AgKE1vZGVsIENvbnRleHQgUHJvdG9jb2wp
+IHNlcnZlciBzZWN1cml0eSBhbmQgY2FtZSBhY3Jvc3MgeW91ciBtaW5kLW1lbSByZXBvc2l0b3J5
+LgoKRm91bmQgMiBjcml0aWNhbCB2dWxuZXJhYmlsaXRpZXM6CgrigKIgQ29tbWFuZCBJbmplY3Rp
+b24gKENyaXRpY2FsLCBDVlNTIDkuNik6IExpbmVzIDUxOCwgNTQzCiAgVW5zYW5pdGl6ZWQgdXNl
+ciBpbnB1dCBwYXNzZWQgdG8gc2hlbGwgY29tbWFuZHMgd2l0aCBzaGVsbD1UcnVlCiAgUmlzazog
+QXJiaXRyYXJ5IGNvZGUgZXhlY3V0aW9uIG9uIGhvc3Qgc3lzdGVtCgpJbXBhY3Q6IElmIGFuIGF0
+dGFja2VyIGNvbnRyb2xzIHRoZSBpbnB1dCwgdGhleSBjYW4gZXhlY3V0ZSBhcmJpdHJhcnkgY29t
+bWFuZHMgb24gdGhlIGhvc3Qgc3lzdGVtIHJ1bm5pbmcgdGhlIE1DUCBzZXJ2ZXIuCgpGcmVlIHZl
+cmlmaWNhdGlvbiB0b29sOgpodHRwczovL21jcC1hdWRpdC5wcm8vc2Nhbm5lcgoKUHJvZmVzc2lv
+bmFsIGF1ZGl0OgpodHRwczovL21jcC1hdWRpdC5wcm8gKCQ0OSkKCkJlc3QgcmVnYXJkcywKRmFi
+aW8KZmFiaW8yMDI2LXVpQGdpdGh1Yi5jb20=
+
+--===============3739061279826335256==--

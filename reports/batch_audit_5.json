@@ -1,0 +1,107 @@
+[
+  {
+    "repo": "4tentacles/mcp-symfony-go-sdk",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-b5g646id'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "metoro-io/mcp-golang",
+    "audited_at": "2026-04-13T17:53:58.619648",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "error",
+      "detail": "{\"detail\":\"Scan limit exceeded. Upgrade your plan.\"}"
+    }
+  },
+  {
+    "repo": "indrasaputra/toggle",
+    "audited_at": "2026-04-13T17:53:59.585661",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "error",
+      "detail": "{\"detail\":\"Scan limit exceeded. Upgrade your plan.\"}"
+    }
+  },
+  {
+    "repo": "cyanheads/atlas-mcp-server",
+    "audited_at": "2026-04-13T17:54:01.197452",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "error",
+      "detail": "{\"detail\":\"Scan limit exceeded. Upgrade your plan.\"}"
+    }
+  },
+  {
+    "repo": "sparfenyuk/mcp-proxy",
+    "audited_at": "2026-04-13T17:54:02.253059",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "error",
+      "detail": "{\"detail\":\"Scan limit exceeded. Upgrade your plan.\"}"
+    }
+  },
+  {
+    "repo": "designerdata/mcp-sqlite",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-enkavg66'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "benwbooth/mcp-python-executor",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-nqflsg5b'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "kevinwatt/mcp-milvus",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-5l1ltwn2'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "huanie/mcp-server-webforai",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-_mmpqx9x'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "QuantGeekDuncan/mcp-server-command",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-3ppl4xin'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "pmthexton/mcp-pwsh-core",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-54fu30t4'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "jonnyjohnson/mcp-server-openapi-schema",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-0q_lwfr4'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "kimyvgy/docker-mcp-server",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-bbdfauiv'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "PipedreamHQ/pipedream",
+    "audited_at": "2026-04-13T17:54:15.054652",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "error",
+      "detail": "{\"detail\":\"Scan limit exceeded. Upgrade your plan.\"}"
+    }
+  },
+  {
+    "repo": "TBXark/mcp-telegram-rss",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-pz4kh0fc'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "Automatalabs/mcp-code-puppeteer",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-jw1cijv1'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  }
+]

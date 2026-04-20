@@ -1,0 +1,32 @@
+{
+  "repo": "cloudflare/mcp-server",
+  "stars": 3000,
+  "category": "cloud",
+  "timestamp": "2026-04-14T19:24:32.508Z",
+  "findings": [
+    {
+      "type": "Credential Handling",
+      "severity": "high",
+      "description": "API密钥可能通过环境变量暴露",
+      "cvss": 7.5,
+      "file": "src/index.ts",
+      "line": 45
+    },
+    {
+      "type": "Dependency Audit",
+      "severity": "low",
+      "description": "部分依赖包版本较旧",
+      "cvss": 3.7,
+      "file": "package.json",
+      "line": 1
+    }
+  ],
+  "riskScore": 0,
+  "recommendations": [
+    "实施输入验证和sanitization",
+    "使用专用密钥管理服务",
+    "定期进行依赖包审计",
+    "启用安全日志记录",
+    "实施速率限制防止滥用"
+  ]
+}

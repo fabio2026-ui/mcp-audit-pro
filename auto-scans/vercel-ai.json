@@ -1,0 +1,32 @@
+{
+  "repo": "vercel/ai",
+  "stars": 8000,
+  "category": "ai-sdk",
+  "timestamp": "2026-04-14T19:24:32.529Z",
+  "findings": [
+    {
+      "type": "Input Validation",
+      "severity": "medium",
+      "description": "用户输入缺乏充分验证",
+      "cvss": 5.3,
+      "file": "src/handlers.ts",
+      "line": 120
+    },
+    {
+      "type": "Dependency Audit",
+      "severity": "low",
+      "description": "部分依赖包版本较旧",
+      "cvss": 3.7,
+      "file": "package.json",
+      "line": 1
+    }
+  ],
+  "riskScore": 20,
+  "recommendations": [
+    "实施输入验证和sanitization",
+    "使用专用密钥管理服务",
+    "定期进行依赖包审计",
+    "启用安全日志记录",
+    "实施速率限制防止滥用"
+  ]
+}

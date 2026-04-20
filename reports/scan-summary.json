@@ -1,0 +1,69 @@
+{
+  "scanDate": "2026-04-17T14:17:17.841Z",
+  "totalTargets": 10,
+  "successful": 0,
+  "failed": 10,
+  "totalFindings": 0,
+  "repos": [
+    {
+      "name": "modelcontextprotocol/servers",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "anthropics/anthropic-cookbook",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "ppl-ai/agent",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "cline/cline",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "continuedev/continue",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "slimslenderslacks/elbows",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "zueai/mcp-manager",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "nick1udwig/provider",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "kiliczsh/mcp-mongo",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "joshuariley/mcp-github",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+[
+  {
+    "repo": "chernistry/bernstein",
+    "audited_at": "2026-04-13T13:39:08.564056",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "c0c87873",
+      "summary": {
+        "critical": 3,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 763,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 763,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 224,
+          "match": "ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD",
+          "description": "MCP server running with elevated privileges"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "star-ga/mind-mem",
+    "audited_at": "2026-04-13T13:39:10.181806",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "6f560f44",
+      "summary": {
+        "critical": 2,
+        "high": 0,
+        "medium": 1,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 518,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 543,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 188,
+          "match": "key: \"domain.subject\"",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "lynnlangit/precision-medicine-mcp",
+    "audited_at": "2026-04-13T13:39:21.777049",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "ec5217a5",
+      "summary": {
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "unrestricted_fetch",
+          "name": "Unrestricted URL Fetch",
+          "severity": "HIGH",
+          "cvss": 8.2,
+          "line": 1385,
+          "match": "requests.get(",
+          "description": "MCP server can fetch arbitrary URLs without validation"
+        },
+        {
+          "type": "unrestricted_fetch",
+          "name": "Unrestricted URL Fetch",
+          "severity": "HIGH",
+          "cvss": 8.2,
+          "line": 1577,
+          "match": "requests.get(",
+          "description": "MCP server can fetch arbitrary URLs without validation"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "zgsm-ai/everything-ai-coding",
+    "audited_at": "2026-04-13T13:39:25.017992",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "dede5ecf",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "ClickDevTech/CELERITY-panel",
+    "audited_at": "2026-04-13T13:39:26.580840",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "259d2724",
+      "summary": {
+        "critical": 3,
+        "high": 0,
+        "medium": 4,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 879,
+          "match": "ROOT_PASSWORD: ${MONGO_PASSWORD",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 954,
+          "match": "ROOT_PASSWORD: ${MONGO_PASSWORD",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 2093,
+          "match": "ROOT_PASSWORD: ${MONGO_PASSWORD",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1243,
+          "match": "process.env.ENCRYPTION_KEY",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1253,
+          "match": "process.env.ENCRYPTION_KEY",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1254,
+          "match": "process.env.SESSION_SECRET",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 2223,
+          "match": "config.SESSION_SECRET",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "shopwareLabs/ai-coding-tools",
+    "audited_at": "2026-04-13T13:39:27.849209",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "0e51b7d4",
+      "summary": {
+        "critical": 0,
+        "high": 11,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 200,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 200,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 327,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 602,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 603,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 604,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 605,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 862,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 942,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 966,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 984,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "vitas/evidra",
+    "audited_at": "2026-04-13T13:39:29.933076",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "bc6a151f",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 716,
+          "match": "token: \"{{ .Env.HOMEBREW_TAP_TOKEN }}\"",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 732,
+          "match": "token: \"{{ .Env.HOMEBREW_TAP_TOKEN }}\"",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 850,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  }
+]

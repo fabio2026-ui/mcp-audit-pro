@@ -1,0 +1,16 @@
+4tentacles/mcp-symfony-go-sdk
+metoro-io/mcp-golang
+indrasaputra/toggle
+cyanheads/atlas-mcp-server
+sparfenyuk/mcp-proxy
+designerdata/mcp-sqlite
+benwbooth/mcp-python-executor
+kevinwatt/mcp-milvus
+huanie/mcp-server-webforai
+QuantGeekDuncan/mcp-server-command
+pmthexton/mcp-pwsh-core
+jonnyjohnson/mcp-server-openapi-schema
+kimyvgy/docker-mcp-server
+PipedreamHQ/pipedream
+TBXark/mcp-telegram-rss
+Automatalabs/mcp-code-puppeteer

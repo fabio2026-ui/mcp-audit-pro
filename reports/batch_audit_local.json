@@ -1,0 +1,584 @@
+[
+  {
+    "repo": "4tentacles/mcp-symfony-go-sdk",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-1gbk9nyu/mcp-symfony-go-sdk'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "metoro-io/mcp-golang",
+    "status": "completed",
+    "findings": [
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 7036,
+        "match": "http.Get(",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      }
+    ],
+    "summary": {
+      "critical": 0,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 1
+    },
+    "code_length": 209874
+  },
+  {
+    "repo": "indrasaputra/toggle",
+    "status": "completed",
+    "findings": [
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 1020,
+        "match": "http.get(",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 2748,
+        "match": "Password:        \"password\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 2769,
+        "match": "Password:        \"password\"",
+        "description": "Hardcoded credentials in source code"
+      }
+    ],
+    "summary": {
+      "critical": 2,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 3
+    },
+    "code_length": 335912
+  },
+  {
+    "repo": "cyanheads/atlas-mcp-server",
+    "status": "completed",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0
+    },
+    "code_length": 835430
+  },
+  {
+    "repo": "sparfenyuk/mcp-proxy",
+    "status": "completed",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0
+    },
+    "code_length": 103390
+  },
+  {
+    "repo": "designerdata/mcp-sqlite",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-15199uup/mcp-sqlite'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "benwbooth/mcp-python-executor",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-_yekvs64/mcp-python-executor'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "kevinwatt/mcp-milvus",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-bsjp9s_2/mcp-milvus'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "huanie/mcp-server-webforai",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-vx8k90n1/mcp-server-webforai'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "QuantGeekDuncan/mcp-server-command",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-68erj6jy/mcp-server-command'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "pmthexton/mcp-pwsh-core",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-3bbf0yv9/mcp-pwsh-core'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "jonnyjohnson/mcp-server-openapi-schema",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-utjyjnw7/mcp-server-openapi-schema'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "kimyvgy/docker-mcp-server",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-9r25lunq/docker-mcp-server'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "PipedreamHQ/pipedream",
+    "status": "completed",
+    "findings": [
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 3836,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 4028,
+        "match": "axios(this, {\n        url: `${envConf.urlPrefix}${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 10418,
+        "match": "axios($, {\n          url: `https://api.xperiencify",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 18584,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 21197,
+        "match": "axios($, {\n        baseURL: `https://assist.${this",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 21689,
+        "match": "axios(this, this._getRequestParams({\n          met",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 21709,
+        "match": "axios(this, this._getRequestParams({\n        metho",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 26418,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 26805,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 29286,
+        "match": "axios({\n      url: `https://swapi.dev/api/films/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 29323,
+        "match": "axios($ ?? this, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 29488,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 32795,
+        "match": "axios($, {\n        baseURL: `https://${this.$auth.",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 34506,
+        "match": "axios(this, {\n        url: `${baseUrl}/report.json",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 37339,
+        "match": "axios($, {\n        ...options,\n        url: `${thi",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 40315,
+        "match": "axios($, {\n        baseURL: `https://${this.$auth.",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 40957,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 41344,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 45010,
+        "match": "axios($, {\n        url: `${this._apiUrl()}",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 51652,
+        "match": "axios(this, {\n    method: \"GET\",\n    url: \\`https:",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 5817,
+        "match": "baseUrlV2()}/tags/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 5884,
+        "match": "baseUrlV2()}/campaigns/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 5916,
+        "match": "baseUrlV2()}/automations/${automationIdStr}/sequen",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6127,
+        "match": "baseUrlV2()}/tasks/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6441,
+        "match": "baseUrlV2()}/opportunities/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6460,
+        "match": "baseUrlV2()}/tasks/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6472,
+        "match": "baseUrlV2()}/users/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6556,
+        "match": "baseUrl()}/opportunities/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6609,
+        "match": "baseUrlV2()}/contacts/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6684,
+        "match": "baseUrl()}/opportunities/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 6717,
+        "match": "baseUrlV2()}/tasks/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 12044,
+        "match": "BaseUrl()}/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 21198,
+        "match": "baseURL: `https://assist.${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 32796,
+        "match": "baseURL: `https://${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 34507,
+        "match": "baseUrl}/report.json?apiKey=${this._apiKey()}&prod",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 40316,
+        "match": "baseURL: `https://${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 42428,
+        "match": "baseUrl}/questions/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 42433,
+        "match": "baseUrl}/users/${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 46787,
+        "match": "baseURL}${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "unrestricted_fetch",
+        "name": "Unrestricted URL Fetch",
+        "severity": "HIGH",
+        "cvss": 8.2,
+        "line": 47960,
+        "match": "baseURL = `https://${",
+        "description": "MCP server can fetch arbitrary URLs without validation"
+      },
+      {
+        "type": "path_traversal",
+        "name": "Path Traversal",
+        "severity": "HIGH",
+        "cvss": 7.5,
+        "line": 3728,
+        "match": "readFileSync(`${appDirectory}/dist/app/${app}",
+        "description": "Unrestricted file system access through path traversal"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 48597,
+        "match": "Secret: \"<client secret>\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 55334,
+        "match": "password: \"pass\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 49097,
+        "match": "token: \"connect-token\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 49108,
+        "match": "token: \"connect-token\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 49127,
+        "match": "token: \"connect-token-with-redirects\"",
+        "description": "Hardcoded credentials in source code"
+      },
+      {
+        "type": "credential_exposure",
+        "name": "Credential Exposure",
+        "severity": "CRITICAL",
+        "cvss": 9.1,
+        "line": 49140,
+        "match": "token: \"connect-token-with-redirects\"",
+        "description": "Hardcoded credentials in source code"
+      }
+    ],
+    "summary": {
+      "critical": 6,
+      "high": 41,
+      "medium": 0,
+      "low": 0,
+      "total": 47
+    },
+    "code_length": 1470966
+  },
+  {
+    "repo": "TBXark/mcp-telegram-rss",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-hfd4yoxk/mcp-telegram-rss'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  },
+  {
+    "repo": "Automatalabs/mcp-code-puppeteer",
+    "status": "error",
+    "error": "Git clone failed: Cloning into '/tmp/mcp-audit-vsjo4emu/mcp-code-puppeteer'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "mcp-audit-pro",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy": "echo 'Deploy to GitHub Pages or Vercel'"
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "owner": "modelcontextprotocol",
+    "name": "servers",
+    "url": "https://github.com/modelcontextprotocol/servers.git",
+    "priority": "high",
+    "reason": "官方示例服务器，流量大"
+  },
+  {
+    "owner": "anthropics",
+    "name": "anthropic-cookbook",
+    "url": "https://github.com/anthropics/anthropic-cookbook.git",
+    "priority": "high",
+    "reason": "Anthropic官方，潜在企业客户"
+  },
+  {
+    "owner": "ppl-ai",
+    "name": "agent",
+    "url": "https://github.com/ppl-ai/agent.git",
+    "priority": "high",
+    "reason": "Perplexity AI的agent，知名度高"
+  },
+  {
+    "owner": "cline",
+    "name": "cline",
+    "url": "https://github.com/cline/cline.git",
+    "priority": "high",
+    "reason": "VS Code AI助手，用户量大"
+  },
+  {
+    "owner": "continuedev",
+    "name": "continue",
+    "url": "https://github.com/continuedev/continue.git",
+    "priority": "high",
+    "reason": "开源AI编程助手，热门项目"
+  },
+  {
+    "owner": "slimslenderslacks",
+    "name": "elbows",
+    "url": "https://github.com/slimslenderslacks/elbows.git",
+    "priority": "medium",
+    "reason": "MCP相关项目"
+  },
+  {
+    "owner": "zueai",
+    "name": "mcp-manager",
+    "url": "https://github.com/zueai/mcp-manager.git",
+    "priority": "medium",
+    "reason": "MCP管理工具"
+  },
+  {
+    "owner": "nick1udwig",
+    "name": "provider",
+    "url": "https://github.com/nick1udwig/provider.git",
+    "priority": "medium",
+    "reason": "MCP provider实现"
+  },
+  {
+    "owner": "kiliczsh",
+    "name": "mcp-mongo",
+    "url": "https://github.com/kiliczsh/mcp-mongo.git",
+    "priority": "high",
+    "reason": "数据库相关，安全风险高"
+  },
+  {
+    "owner": "joshuariley",
+    "name": "mcp-github",
+    "url": "https://github.com/joshuariley/mcp-github.git",
+    "priority": "medium",
+    "reason": "GitHub集成，广泛使用"
+  }
+]

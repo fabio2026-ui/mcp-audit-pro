@@ -1,0 +1,77 @@
+[
+  {
+    "repo": "punkpeye/awesome-mcp-servers",
+    "audited_at": "2026-04-13T13:18:26.985592",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "scan_id": "9673cde7",
+      "status": "completed",
+      "vulnerabilities_found": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  {
+    "repo": "microsoft/playwright-mcp",
+    "audited_at": "2026-04-13T13:18:27.981475",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "scan_id": "534bfbd3",
+      "status": "completed",
+      "vulnerabilities_found": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  {
+    "repo": "github/github-mcp-server",
+    "audited_at": "2026-04-13T13:18:29.098356",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "scan_id": "97af9f51",
+      "status": "completed",
+      "vulnerabilities_found": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  {
+    "repo": "PrefectHQ/fastmcp",
+    "audited_at": "2026-04-13T13:18:33.816824",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "scan_id": "2f94c3c1",
+      "status": "completed",
+      "vulnerabilities_found": 2,
+      "critical": 0,
+      "high": 2,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  {
+    "repo": "activepieces/activepieces",
+    "audited_at": "2026-04-13T13:18:45.985606",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "scan_id": "da3a8d88",
+      "status": "completed",
+      "vulnerabilities_found": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  }
+]

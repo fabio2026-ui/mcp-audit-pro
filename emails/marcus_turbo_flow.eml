@@ -1,0 +1,23 @@
+Content-Type: multipart/mixed; boundary="===============6921100178082780703=="
+MIME-Version: 1.0
+From: fabio@eucrossborder.com
+To: marcus.patman@gmail.com
+Subject: Security research: privilege escalation issues in turbo-flow
+Date: Thu, 16 Apr 2026 00:56:12 +0800
+
+--===============6921100178082780703==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgTWFyY3VzLAoKSSdtIHJlc2VhcmNoaW5nIE1DUCBzZXJ2ZXIgc2VjdXJpdHkgYW5kIGFuYWx5
+emVkIHlvdXIgdHVyYm8tZmxvdyByZXBvc2l0b3J5LgoKRm91bmQgMiBwcml2aWxlZ2UgZXNjYWxh
+dGlvbiBpc3N1ZXM6CuKAoiBMaW5lcyAxMjgzLCAyMzY5IChDVlNTIDguOCkK4oCiIEVsZXZhdGVk
+IHBlcm1pc3Npb24gcmVxdWlyZW1lbnRzIHdpdGhvdXQgcHJvcGVyIGlzb2xhdGlvbgoKUmlzazog
+TUNQIHNlcnZlciBydW5uaW5nIHdpdGggc3VkbyA9IGNvbXBsZXRlIGhvc3QgY29tcHJvbWlzZQoK
+VGhpcyBpcyBwYXJ0aWN1bGFybHkgZGFuZ2Vyb3VzIHNpbmNlIE1DUCBzZXJ2ZXJzIGV4ZWN1dGUg
+Y29kZSBhdXRvbWF0aWNhbGx5IGJhc2VkIG9uIEFJIGFnZW50IHJlcXVlc3RzLgoKRnJlZSB2ZXJp
+ZmljYXRpb246Cmh0dHBzOi8vbWNwLWF1ZGl0LnByby9zY2FubmVyCgpQcm9mZXNzaW9uYWwgYXVk
+aXQ6Cmh0dHBzOi8vbWNwLWF1ZGl0LnBybyAoJDQ5KQoKQmVzdCByZWdhcmRzLApGYWJpbw==
+
+--===============6921100178082780703==--

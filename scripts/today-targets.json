@@ -1,0 +1,23 @@
+[
+  {
+    "owner": "modelcontextprotocol",
+    "name": "servers",
+    "url": "https://github.com/modelcontextprotocol/servers.git",
+    "priority": "high",
+    "reason": "官方示例服务器，流量大"
+  },
+  {
+    "owner": "anthropics",
+    "name": "anthropic-cookbook",
+    "url": "https://github.com/anthropics/anthropic-cookbook.git",
+    "priority": "high",
+    "reason": "Anthropic官方，潜在企业客户"
+  },
+  {
+    "owner": "ppl-ai",
+    "name": "agent",
+    "url": "https://github.com/ppl-ai/agent.git",
+    "priority": "high",
+    "reason": "Perplexity AI的agent，知名度高"
+  }
+]

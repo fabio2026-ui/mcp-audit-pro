@@ -1,0 +1,22 @@
+{
+  "scanDate": "2026-04-14T19:24:32.534Z",
+  "totalScanned": 8,
+  "highSeverity": 2,
+  "mediumSeverity": 2,
+  "lowSeverity": 8,
+  "averageRiskScore": "14.4",
+  "topRiskRepos": [
+    {
+      "repo": "modelcontextprotocol/servers",
+      "riskScore": 70
+    },
+    {
+      "repo": "stripe/mcp",
+      "riskScore": 25
+    },
+    {
+      "repo": "vercel/ai",
+      "riskScore": 20
+    }
+  ]
+}

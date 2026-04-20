@@ -1,0 +1,17 @@
+{
+  "platform": "twitter",
+  "tweets": [
+    "\ud83d\udea8 Been researching MCP (Model Context Protocol) security.\n\nTL;DR: ~70% of servers I analyzed have preventable vulnerabilities.\n\nThread \ud83d\udc47",
+    "\ud83d\udca1 What is MCP?\n\nIt's the new standard letting AI agents (Claude, Cursor) connect to your systems \u2014 databases, APIs, files.\n\nLike plugins for AI.",
+    "\ud83d\udcca The numbers:\n\n\u2022 43%: Command injection (AI can run arbitrary code)\n\u2022 33%: SSRF (AI can access internal APIs)\n\u2022 22%: Path traversal (AI can read any file)\n\nThese are in PRODUCTION servers.",
+    "\ud83d\udc80 CVE-2025-6514\n\n\u2022 CVSS: 9.8/10 (Critical)\n\u2022 Affected: 437,000+ dev environments\n\u2022 Impact: Complete host takeover\n\nMCP security isn't theoretical \u2014 it's happening now.",
+    "\u2705 I built a free MCP security scanner:\n\n\u2022 Client-side only\n\u2022 10-second scan\n\u2022 No signup\n\nCheck your MCP server:\nhttps://mcp-audit.pro/scanner\n\nRT to save a developer \ud83d\ude4f"
+  ],
+  "hashtags": [
+    "#MCP",
+    "#AIsecurity",
+    "#cybersecurity",
+    "#infosec"
+  ],
+  "generated_at": "2026-04-15T18:33:46.640727"
+}

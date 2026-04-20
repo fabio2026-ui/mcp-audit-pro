@@ -1,0 +1,48 @@
+{
+  "total_repositories": 16,
+  "successful_audits": 5,
+  "vulnerable_repositories": 3,
+  "vulnerability_rate": 60.0,
+  "total_findings": 51,
+  "critical": 8,
+  "high": 43,
+  "medium": 0,
+  "output": "reports/batch_audit_local.json",
+  "repositories": [
+    {
+      "name": "metoro-io/mcp-golang",
+      "findings": 1,
+      "critical": 0,
+      "high": 1,
+      "medium": 0
+    },
+    {
+      "name": "indrasaputra/toggle",
+      "findings": 3,
+      "critical": 2,
+      "high": 1,
+      "medium": 0
+    },
+    {
+      "name": "cyanheads/atlas-mcp-server",
+      "findings": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0
+    },
+    {
+      "name": "sparfenyuk/mcp-proxy",
+      "findings": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0
+    },
+    {
+      "name": "PipedreamHQ/pipedream",
+      "findings": 47,
+      "critical": 6,
+      "high": 41,
+      "medium": 0
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+[
+  {
+    "repo": "vasylenko/bear-notes-mcp",
+    "audited_at": "2026-04-13T17:06:51.850799",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "531278d7",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "stacklok/toolhive-registry-server",
+    "audited_at": "2026-04-13T17:06:53.060006",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "b1bbb7dc",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "antoinebou12/uml-mcp",
+    "audited_at": "2026-04-13T17:06:55.167963",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "982af94f",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "RyjoxTechnologies/Octopoda-OS",
+    "audited_at": "2026-04-13T17:06:58.241008",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "674af89b",
+      "summary": {
+        "critical": 0,
+        "high": 1,
+        "medium": 11,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "unrestricted_fetch",
+          "name": "Unrestricted URL Fetch",
+          "severity": "HIGH",
+          "cvss": 8.2,
+          "line": 1254,
+          "match": "requests.get(",
+          "description": "MCP server can fetch arbitrary URLs without validation"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1303,
+          "match": "key: \").strip()\n    except (EOFError, KeyboardInte",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1413,
+          "match": "Password: \")\n    except (EOFError, KeyboardInterru",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 113,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 272,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 935,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1381,
+          "match": "api_key =",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1434,
+          "match": "api_key =",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1849,
+          "match": "api_key=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1971,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 1972,
+          "match": "API_KEY=",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 2142,
+          "match": "api_key =",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "roampal-ai/roampal-core",
+    "audited_at": "2026-04-13T17:06:59.356224",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "d672b8a1",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "star-ga/mind-mem",
+    "audited_at": "2026-04-13T17:07:00.887738",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "e3a35a01",
+      "summary": {
+        "critical": 2,
+        "high": 0,
+        "medium": 1,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 518,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 543,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 188,
+          "match": "key: \"domain.subject\"",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "Teamwork/mcp",
+    "audited_at": "2026-04-13T17:07:02.029177",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "e4362990",
+      "summary": {
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 1796,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 1796,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "marcuspat/turbo-flow",
+    "audited_at": "2026-04-13T17:07:05.313404",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "445675f5",
+      "summary": {
+        "critical": 2,
+        "high": 0,
+        "medium": 2,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 1283,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 2369,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 223,
+          "match": "key: \"node.kubernetes.io/unreachable\"",
+          "description": "Hardcoded credentials in source code"
+        },
+        {
+          "type": "credential_exposure",
+          "name": "Credential Exposure",
+          "severity": "MEDIUM",
+          "cvss": 6.5,
+          "line": 227,
+          "match": "key: \"node.kubernetes.io/not-ready\"",
+          "description": "Hardcoded credentials in source code"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "DassianInc/dassian-adt",
+    "audited_at": "2026-04-13T17:07:07.434960",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "e6e8e9e6",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "zerowand01/markplane",
+    "audited_at": "2026-04-13T17:07:08.786306",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "7b31f294",
+      "summary": {
+        "critical": 3,
+        "high": 4,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 153,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 153,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 1407,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 1705,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 134,
+          "match": "sudo\n",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 739,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 739,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "naveenraj-17/synapse-ai",
+    "audited_at": "2026-04-13T17:07:10.119665",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "290ae32e",
+      "summary": {
+        "critical": 6,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 1447,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 1452,
+          "match": "shell=True",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 919,
+          "match": "path.join(VENV_DIR, \"Scripts\" if IS_WIN else \"bin\"",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 920,
+          "match": "path.join(VENV_DIR, \"Scripts\" if IS_WIN else \"bin\"",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 1121,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 1175,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 1239,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 1241,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "ebullient/obsidian-vault-mcp",
+    "audited_at": "2026-04-13T17:07:11.191874",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "8f6ad8cc",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "leshchenko1979/fast-mcp-telegram",
+    "audited_at": "2026-04-13T17:07:12.275890",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "0f72a7cb",
+      "summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": []
+    }
+  },
+  {
+    "repo": "Palm1r/llmcore",
+    "audited_at": "2026-04-13T17:07:13.527035",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "0e892ad1",
+      "summary": {
+        "critical": 2,
+        "high": 3,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 323,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 967,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 967,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 281,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        },
+        {
+          "type": "privileged_escalation",
+          "name": "Privileged Escalation",
+          "severity": "CRITICAL",
+          "cvss": 8.8,
+          "line": 284,
+          "match": "sudo ",
+          "description": "MCP server running with elevated privileges"
+        }
+      ]
+    }
+  },
+  {
+    "repo": "snapspecter/mitmproxy-mcp",
+    "audited_at": "2026-04-13T17:07:14.820263",
+    "code_length": 80028,
+    "status": "completed",
+    "scan_result": {
+      "status": "completed",
+      "scan_id": "e361bb39",
+      "summary": {
+        "critical": 1,
+        "high": 3,
+        "medium": 0,
+        "low": 0
+      },
+      "vulnerabilities": [
+        {
+          "type": "command_injection",
+          "name": "Command Injection",
+          "severity": "CRITICAL",
+          "cvss": 9.6,
+          "line": 595,
+          "match": "os.system(",
+          "description": "Unsanitized user input passed to command execution functions"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 2198,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 2198,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        },
+        {
+          "type": "path_traversal",
+          "name": "Path Traversal",
+          "severity": "HIGH",
+          "cvss": 7.5,
+          "line": 2198,
+          "match": "../",
+          "description": "Unrestricted file system access through path traversal"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "total_repositories": 0,
+  "vulnerable_repositories": 0,
+  "vulnerability_rate": 0,
+  "total_findings": 0,
+  "critical": 0,
+  "high": 0,
+  "medium": 0,
+  "output": "reports/batch_audit_5.json",
+  "repositories": []
+}

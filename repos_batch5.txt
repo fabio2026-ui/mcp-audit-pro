@@ -1,0 +1,42 @@
+# Batch 5 - Additional MCP Repositories for Audit
+
+# Go-based MCP servers
+github.com/4tentacles/mcp-symfony-go-sdk
+github.com/metoro-io/mcp-golang
+
+# Python-based MCP servers  
+github.com/indrasaputra/toggle
+
+# TypeScript/Node MCP servers
+github.com/cyanheads/atlas-mcp-server
+github.com/sparfenyuk/mcp-proxy
+
+# Database MCP servers
+github.com/designerdata/mcp-sqlite
+github.com/benwbooth/mcp-python-executor
+
+# AI/ML MCP servers
+github.com/kevinwatt/mcp-milvus
+github.com/huanie/mcp-server-webforai
+
+# System/Shell MCP servers
+github.com/QuantGeekDuncan/mcp-server-command
+
+# Security MCP servers
+github.com/pmthexton/mcp-pwsh-core
+
+# Search/Knowledge MCP servers
+github.com/Qthor-M aggregators
+
+# Cloud MCP servers
+github.com/jonnyjohnson/mcp-server-openapi-schema
+
+# Utility MCP servers
+github.com/kimyvgy/docker-mcp-server
+github.com/PipedreamHQ/pipedream
+
+# Communication MCP servers  
+github.com/TBXark/mcp-telegram-rss
+
+# Testing MCP servers
+github.com/Automatalabs/mcp-code-puppeteer

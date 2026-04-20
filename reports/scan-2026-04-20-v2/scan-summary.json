@@ -1,0 +1,27 @@
+{
+  "scanDate": "2026-04-20T13:16:25.691Z",
+  "totalTargets": 3,
+  "successful": 0,
+  "failed": 3,
+  "totalFindings": 0,
+  "repos": [
+    {
+      "name": "modelcontextprotocol/servers",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "anthropics/anthropic-cookbook",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    },
+    {
+      "name": "ppl-ai/agent",
+      "findings": 0,
+      "status": "failed",
+      "reportPath": null
+    }
+  ]
+}

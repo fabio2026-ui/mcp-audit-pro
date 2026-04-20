@@ -1,0 +1,22 @@
+Content-Type: multipart/mixed; boundary="===============9110428716370334667=="
+MIME-Version: 1.0
+From: fabio@eucrossborder.com
+To: info@teamwork.com
+Subject: Security research: path traversal in Teamwork MCP server
+Date: Thu, 16 Apr 2026 00:56:12 +0800
+
+--===============9110428716370334667==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgVGVhbXdvcmsgU2VjdXJpdHkgVGVhbSwKCkZvdW5kIDIgcGF0aCB0cmF2ZXJzYWwgdnVsbmVy
+YWJpbGl0aWVzIGluIHlvdXIgTUNQIHNlcnZlcjoKCuKAoiBDVlNTIDcuNSAoSGlnaCkK4oCiIFVu
+c2FuaXRpemVkIGZpbGUgcGF0aHMgYWxsb3cgZGlyZWN0b3J5IHRyYXZlcnNhbAoKUmlzazogQUkg
+Y2FuIHJlYWQgYW55IGZpbGUgb24gaG9zdCBzeXN0ZW06Ci0gL2V0Yy9wYXNzd2QKLSB+Ly5zc2gv
+aWRfcnNhCi0gLmVudiBmaWxlcwotIEFwcGxpY2F0aW9uIGNvbmZpZ3MKClRoaXMgaXMgYSBzaWdu
+aWZpY2FudCByaXNrIGZvciB1c2VycyBydW5uaW5nIHlvdXIgTUNQIHNlcnZlci4KCkZyZWUgc2Nh
+bjoKaHR0cHM6Ly9tY3AtYXVkaXQucHJvL3NjYW5uZXIKClByb2Zlc3Npb25hbCBhdWRpdDoKaHR0
+cHM6Ly9tY3AtYXVkaXQucHJvICgkNDkpCgpCZXN0IHJlZ2FyZHMsCkZhYmlv
+
+--===============9110428716370334667==--

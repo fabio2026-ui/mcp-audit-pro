@@ -1,0 +1,167 @@
+[
+  {
+    "repo": "modelcontextprotocol/server-postgres",
+    "result": {
+      "repo": "modelcontextprotocol/server-postgres",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-1tlehkge'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "modelcontextprotocol/server-git",
+    "result": {
+      "repo": "modelcontextprotocol/server-git",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-vuvfjhy2'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "modelcontextprotocol/server-filesystem",
+    "result": {
+      "repo": "modelcontextprotocol/server-filesystem",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-qlfvzal2'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "punkpeye/fastmcp",
+    "result": {
+      "repo": "punkpeye/fastmcp",
+      "audited_at": "2026-04-15T10:27:36.513178",
+      "code_length": 80028,
+      "status": "completed",
+      "scan_result": {
+        "status": "completed",
+        "scan_id": "8db451db",
+        "summary": {
+          "critical": 0,
+          "high": 2,
+          "medium": 6,
+          "low": 0
+        },
+        "vulnerabilities": [
+          {
+            "type": "unrestricted_fetch",
+            "name": "Unrestricted URL Fetch",
+            "severity": "HIGH",
+            "cvss": 8.2,
+            "line": 1647,
+            "match": "fetch(\n      \"https://www.googleapis.com/oauth2/v2",
+            "description": "MCP server can fetch arbitrary URLs without validation"
+          },
+          {
+            "type": "unrestricted_fetch",
+            "name": "Unrestricted URL Fetch",
+            "severity": "HIGH",
+            "cvss": 8.2,
+            "line": 1767,
+            "match": "fetch(\"https://api.example.com/user\", {\n      head",
+            "description": "MCP server can fetch arbitrary URLs without validation"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 347,
+            "match": "Key: \"./path/to/key.pem\"",
+            "description": "Hardcoded credentials in source code"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 1636,
+            "match": "process.env.GOOGLE_CLIENT_SECRET",
+            "description": "Hardcoded credentials in source code"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 1678,
+            "match": "process.env.OAUTH_CLIENT_SECRET",
+            "description": "Hardcoded credentials in source code"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 1680,
+            "match": "process.env.OAUTH_TOKEN",
+            "description": "Hardcoded credentials in source code"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 1828,
+            "match": "process.env.GOOGLE_CLIENT_SECRET",
+            "description": "Hardcoded credentials in source code"
+          },
+          {
+            "type": "credential_exposure",
+            "name": "Credential Exposure",
+            "severity": "MEDIUM",
+            "cvss": 6.5,
+            "line": 1855,
+            "match": "process.env.GOOGLE_CLIENT_SECRET",
+            "description": "Hardcoded credentials in source code"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "repo": "calclavia/mcp-dockmaster",
+    "result": {
+      "repo": "calclavia/mcp-dockmaster",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-gtp5pvrf'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "gannonh/mcp-browser-automation",
+    "result": {
+      "repo": "gannonh/mcp-browser-automation",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-sdczyhhy'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "jessegross/mcp-deno",
+    "result": {
+      "repo": "jessegross/mcp-deno",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-faoi4wpu'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "kazuph/mcp-discord",
+    "result": {
+      "repo": "kazuph/mcp-discord",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-v4_g3wc3'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "pskill9/mcp-ffmpeg",
+    "result": {
+      "repo": "pskill9/mcp-ffmpeg",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-yzy2_8y9'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  },
+  {
+    "repo": "tadashi-aikawa/mcp-tavily",
+    "result": {
+      "repo": "tadashi-aikawa/mcp-tavily",
+      "status": "error",
+      "error": "Git clone failed: Cloning into '/tmp/mcp-audit-8dppn1b8'...\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    }
+  }
+]
